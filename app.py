@@ -20,12 +20,10 @@ def load_tokens(server_name):
             with open("token_ind.json", "r") as f:
                 tokens = json.load(f)
         elif server_name in {"BR", "US", "SAC", "NA" ,"ME"}:
-            with open("token_br.json", "r") as f:
+            with open("token_me.json", "r") as f:
                 tokens = json.load(f)
         else:
             with open("token_bd.json", "r") as f:
-            else:
-            with open("token_me.json", "r") as f:
                 tokens = json.load(f)
         return tokens
     except Exception as e:
